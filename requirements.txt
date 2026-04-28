@@ -1,0 +1,6 @@
+astrbot-plugin-palworld-ops/
+├── README.md            # 项目说明文档
+├── requirements.txt     # 依赖包列表
+├── main.py              # 插件核心逻辑（接入大模型与 SSH 执行）
+└── logs/
+    └── agent_workflow_20260428.log  # 运行日志归档（直接放你之前生成的日志）
